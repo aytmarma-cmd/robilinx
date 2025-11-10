@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="title">Robux Generator - Roblox Tool</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;900&family=Inter:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="bg-light text-dark">
+
+    <div id="diamond-transition">
+        <svg class="diamond-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2L4 9L12 22L20 9L12 2ZM12 4.67157L5.82843 10L12 20.2588L18.1716 10L12 4.67157Z" fill="currentColor"/>
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 4.67157L5.82843 10L12 20.2588L18.1716 10L12 4.67157Z" fill="currentColor"/>
+        </svg>
+    </div> 
+
+    <canvas id="physics-canvas"></canvas>
+
+    <div class="main-container">
+        
+        <nav id="main-navbar">
+            <div class="navbar-brand">
+                <span class="gradient-text">RIL<span class="logo-o">O</span>BNX</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" data-key="navHome">Home</a></li>
+                <li><a href="#" data-key="navRobuxTool">Robux Tool</a></li>
+                <li><a href="#" data-key="navDeltaExecutor">Delta Executor</a></li>
+                </ul>
+            
+            <button id="lang-toggle-btn" class="lang-toggle-btn lang-en">
+                <span id="lang-icon" class="lang-indicator-icon">🌍</span>
+            </button>
+            
+        </nav>
+        
+        <header class="hero-section">
+            <h1 class="hero-title">
+                <span class="gradient-text" data-key="heroTitle">Get FREE Robux Now</span>
+            </h1>
+            <p class="hero-description" data-key="heroSubtitle">
+                <span id="typing-text"></span>
+                <span class="cursor">|</span>
+            </p>
+
+            <div class="action-buttons">
+                <button class="main-btn btn-green" data-key="btnRobux">
+                    <span class="floating-icon icon-robux"></span> 
+                    Robux Tool
+                </button>
+                <button class="main-btn btn-blue" data-key="btnDelta">
+                    <span class="floating-icon icon-executor"></span> 
+                    Delta Executor
+                </button>
+            </div>
+            
+            <hr class="separator">
+
+        </header>
+        
+        <section class="how-it-works-section">
+            <h2 class="section-title" data-key="howTitle">How It Works</h2>
+            <p class="section-subtitle" data-key="howSubtitle">Our platform leverages secure proxies and a community-driven library to provide you with resources safely and efficiently.</p>
+            
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-number">
+                        <span data-key="stepNumber1">1</span>
+                    </div>
+                    <h3 class="step-title" data-key="stepTitle1">Discover</h3>
+                    <p class="step-description" data-key="stepDesc1">Browse our extensive library or use advanced search filters to find the exact scripts and tools you need.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">
+                        <span data-key="stepNumber2">2</span>
+                    </div>
+                    <h3 class="step-title" data-key="stepTitle2">Get Script</h3>
+                    <p class="step-description" data-key="stepDesc2">Select your desired script, review detailed descriptions, and check community ratings for safety.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">
+                        <span data-key="stepNumber3">3</span>
+                    </div>
+                    <h3 class="step-title" data-key="stepTitle3">Execute</h3>
+                    <p class="step-description" data-key="stepDesc3">Load the script into your preferred executor and enjoy enhanced gameplay. Always follow best practices.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <h2 class="section-title" data-key="faqTitle">Frequently Asked Questions</h2>
+            <p class="section-subtitle" data-key="faqSubtitle">Find answers to common questions about our platform, scripts, and safety.</p>
+
+            <div class="accordion-container">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span data-key="faqQ1">Are the scripts on this platform safe?</span>
+                        <span class="accordion-icon"></span>
+                    </button>
+                    <div class="accordion-content">
+                        <p data-key="faqA1">We strive to ensure the safety of all scripts. Each script undergoes a community review process, and popular scripts are regularly audited. However, always use at your own risk.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span data-key="faqQ2">How often are new scripts added?</span>
+                        <span class="accordion-icon"></span>
+                    </button>
+                    <div class="accordion-content">
+                        <p data-key="faqA2">Our community is constantly growing, and new scripts are added daily! We encourage users to contribute and share their creations.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span data-key="faqQ3">Do I need a script executor?</span>
+                        <span class="accordion-icon"></span>
+                    </button>
+                    <div class="accordion-content">
+                        <p data-key="faqA3">Yes, to run most of the scripts found here, you will need a reliable script executor like Delta Executor. You can find more information on our "Delta Executor" page.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span data-key="faqQ4">How to remove executor/script from my account?</span>
+                        <span class="accordion-icon"></span>
+                    </button>
+                    <div class="accordion-content">
+                        <p data-key="faqA4">Scripts are usually temporary and stop running once you close the game or your executor. For executors, simply uninstall the application from your device.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="gradient-text">RIL<span class="logo-o">O</span>BNX</span>
+            </div>
+            <p class="footer-description" data-key="footerDescription">Your premier destination for Roblox scripts, tools, and guides. Join our community and elevate your gaming experience today.</p>
+            <div class="social-links">
+                <a href="#" class="social-icon" aria-label="Discord">
+                    <i class="fab fa-discord"></i>
+                </a>
+                <a href="#" class="social-icon" aria-label="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+            <p class="copyright" data-key="copyright">&copy; RILOBNX 2025. All rights reserved.</p>
+            <p class="disclaimer" data-key="disclaimer">Disclaimer: RILOBNX is an independent third-party platform offering scripts and tools for Roblox. Use all resources responsibly and at your own risk. RILOBNX is not affiliated with, endorsed, sponsored, or specifically approved by Roblox Corporation.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
